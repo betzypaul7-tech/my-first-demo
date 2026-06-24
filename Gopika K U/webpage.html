@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML5 Teaching Webpage</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f4f8fb;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #0b5ed7;
+      color: white;
+      padding: 30px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #083b8a;
+      padding: 12px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 12px;
+      font-weight: bold;
+    }
+
+    section {
+      background-color: white;
+      margin: 20px auto;
+      padding: 25px;
+      width: 85%;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #0b5ed7;
+      border-bottom: 2px solid #0b5ed7;
+      padding-bottom: 6px;
+    }
+
+    code, pre {
+      background-color: #eef3ff;
+      padding: 8px;
+      border-radius: 6px;
+      display: block;
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+
+    th, td {
+      border: 1px solid #777;
+      padding: 10px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #dce9ff;
+    }
+
+    form input, form select, form textarea {
+      width: 100%;
+      padding: 8px;
+      margin: 8px 0 15px;
+      border: 1px solid #aaa;
+      border-radius: 5px;
+    }
+
+    button {
+      background-color: #0b5ed7;
+      color: white;
+      padding: 10px 18px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #083b8a;
+    }
+
+    footer {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+
+    .highlight {
+      color: #d63384;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- This is the header section of the webpage -->
+  <header>
+    <h1>Introduction to HTML5</h1>
+    <p>A simple teaching webpage for UG students</p>
+  </header>
+
+  <!-- Navigation menu using semantic nav tag -->
+  <nav>
+    <a href="#intro">HTML5</a>
+    <a href="#tags">Tags</a>
+    <a href="#semantic">Semantic Tags</a>
+    <a href="#text">Text</a>
+    <a href="#lists">Lists</a>
+    <a href="#forms">Forms</a>
+    <a href="#tables">Tables</a>
+  </nav>
+
+  <main>
+
+    <section id="intro">
+      <h2>1. Introduction to HTML5</h2>
+      <p><strong>HTML5</strong> stands for HyperText Markup Language version 5. It is used to create the structure of web pages.</p>
+      <p>HTML5 supports text, images, links, tables, forms, audio, video, and semantic layout elements.</p>
+
+      <h3>Basic HTML5 Document Structure</h3>
+      <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;My First Webpage&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Hello Students&lt;/h1&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+      </pre>
+    </section>
+
+    <section id="tags">
+      <h2>2. Tags, Attributes, and Elements</h2>
+      <p>An <strong>HTML tag</strong> tells the browser how to display content.</p>
+      <p>An <strong>element</strong> includes the opening tag, content, and closing tag.</p>
+      <p>An <strong>attribute</strong> gives extra information about an element.</p>
+
+      <h3>Example</h3>
+      <pre>&lt;a href="https://www.google.com"&gt;Visit Google&lt;/a&gt;</pre>
+      <p>Here, <span class="highlight">&lt;a&gt;</span> is the tag, <span class="highlight">href</span> is the attribute, and the complete line is an element.</p>
+    </section>
+
+    <section>
+      <h2>3. Doctype Element and Comments</h2>
+      <p>The <strong>&lt;!DOCTYPE html&gt;</strong> declaration tells the browser that the document uses HTML5.</p>
+      <p>Comments are used to write notes inside code. They are not displayed on the webpage.</p>
+
+      <pre>
+&lt;!DOCTYPE html&gt;
+&lt;!-- This is a comment in HTML --&gt;
+      </pre>
+    </section>
+
+    <section id="semantic">
+      <h2>4. Semantic Tags</h2>
+      <p>Semantic tags clearly describe the meaning of the content. They make the webpage more readable and meaningful.</p>
+
+      <article>
+        <h3>Example of Article Tag</h3>
+        <p>This paragraph is inside an &lt;article&gt; tag. It can be used for blog posts, news articles, or independent content.</p>
+      </article>
+
+      <aside>
+        <h3>Aside Tag</h3>
+        <p>This is extra related information placed inside an &lt;aside&gt; tag.</p>
+      </aside>
+
+      <p>Common semantic tags include:</p>
+      <ul>
+        <li>&lt;header&gt;</li>
+        <li>&lt;nav&gt;</li>
+        <li>&lt;main&gt;</li>
+        <li>&lt;section&gt;</li>
+        <li>&lt;article&gt;</li>
+        <li>&lt;aside&gt;</li>
+        <li>&lt;footer&gt;</li>
+      </ul>
+    </section>
+
+    <section id="text">
+      <h2>5. Headings, Paragraphs, and Formatting Text</h2>
+      <h1>This is Heading 1</h1>
+      <h2>This is Heading 2</h2>
+      <h3>This is Heading 3</h3>
+
+      <p>This is a paragraph. Paragraphs are written using the &lt;p&gt; tag.</p>
+      <p><b>Bold text</b>, <i>italic text</i>, <u>underlined text</u>, and <mark>highlighted text</mark> are formatting examples.</p>
+      <p>Water formula example: H<sub>2</sub>O</p>
+      <p>Square example: x<sup>2</sup></p>
+    </section>
+
+    <section id="lists">
+      <h2>6. Lists, Links, and Images</h2>
+
+      <h3>Ordered List</h3>
+      <ol>
+        <li>Open Notepad</li>
+        <li>Write HTML code</li>
+        <li>Save as index.html</li>
+        <li>Open in browser</li>
+      </ol>
+
+      <h3>Unordered List</h3>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+      </ul>
+
+      <h3>Link Example</h3>
+      <p>Click here to visit <a href="https://www.w3schools.com/" target="_blank">W3 School</a>.</p>
+
+      <h3>Image Example</h3>
+      <img src="source imgs/girl-student.jpg" alt="Sample Image" width="300">
+    </section>
+
+    <section id="forms">
+      <h2>7. Forms</h2>
+      <p>Forms are used to collect user input.</p>
+
+      <form onsubmit="showFormMessage(event)">
+        <label for="name">Name:</label>
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="Enter your email">
+
+        <label for="course">Select Course:</label>
+        <select id="course">
+          <option>BSc Computer Science</option>
+          <option>BCA</option>
+          <option>MSc Computer Science</option>
+        </select>
+
+        <label for="message">Message:</label>
+        <textarea id="message" rows="4" placeholder="Write your message"></textarea>
+
+        <button type="submit">Submit</button>
+      </form>
+
+      <p id="formResult" class="highlight"></p>
+    </section>
+
+    <section id="tables">
+      <h2>8. Tables</h2>
+      <p>Tables are used to arrange data in rows and columns.</p>
+
+      <table>
+        <tr>
+          <th>Sl. No.</th>
+          <th>Tag</th>
+          <th>Purpose</th>
+        </tr>
+        <tr>
+          <td>1</td>
+          <td>&lt;h1&gt; to &lt;h6&gt;</td>
+          <td>Used for headings</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>&lt;p&gt;</td>
+          <td>Used for paragraphs</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>&lt;a&gt;</td>
+          <td>Used for links</td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td>&lt;img&gt;</td>
+          <td>Used for images</td>
+        </tr>
+      </table>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 HTML5 Teaching Webpage | Created for Classroom Learning</p>
+  </footer>
+
+  <script>
+    function showFormMessage(event) {
+      event.preventDefault();
+      let studentName = document.getElementById("name").value;
+
+      if (studentName === "") {
+        document.getElementById("formResult").innerHTML = "Please enter your name.";
+      } else {
+        document.getElementById("formResult").innerHTML = "Thank you, " + studentName + "! Your form has been submitted.";
+      }
+    }
+  </script>
+
+</body>
+</html>
